@@ -1,0 +1,16 @@
+---
+import { Font } from 'astro:assets';
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>Font multi-preload repro</title>
+		<Font cssVariable="--font-inter" preload />
+		<Font cssVariable="--font-roboto" preload />
+	</head>
+	<body>
+		<h1 style="font-family: var(--font-inter)">Inter heading</h1>
+		<p style="font-family: var(--font-roboto)">Roboto body text.</p>
+	</body>
+</html>
