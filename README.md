@@ -42,7 +42,7 @@ All `<style>` blocks grouped before all `<link rel="preload">`:
 
 ## Linked issue
 
-TODO: paste issue URL after filing.
+https://github.com/withastro/astro/issues/16733
 
 ## Versions
 
